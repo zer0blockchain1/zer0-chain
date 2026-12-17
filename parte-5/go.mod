@@ -1,0 +1,25 @@
+module zer0emission
+
+go 1.22.0
+
+toolchain go1.23.4
+
+require (
+	zer0core v0.0.0
+	zer0devnet v0.0.0
+	zer0ghost v0.0.0
+	zer0hybrid v0.0.0
+)
+
+require (
+	github.com/cloudflare/circl v1.5.0 // indirect
+	golang.org/x/sys v0.10.0 // indirect
+)
+
+replace zer0core => ../parte-1/codigo
+
+replace zer0devnet => ../parte-2
+
+replace zer0hybrid => ../parte-3
+
+replace zer0ghost => ../parte-4
