@@ -97,6 +97,4 @@ home-grown crypto. We publish what was found and fixed — never
 
 ## License
 
-License decision pending before first public release (Apache-2.0
-recommended, the Cosmos ecosystem standard). Until a `LICENSE` file lands
-in this repo, all rights are reserved.
+Apache License 2.0 — see the `LICENSE` file in this repository.
